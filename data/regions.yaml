@@ -1,0 +1,27 @@
+# 6 个脑叶(lobe)，每叶 3 个脑区(region)。dye 是荧光染料色。
+lobes:
+  roots:    {name: 根系, dye: "#5cc8ff", note: 数学、历史与符号传统}
+  learning: {name: 学习, dye: "#4dffa1", note: 机器如何从数据与奖励中改变自己}
+  senses:   {name: 感官, dye: "#ff9d45", note: 看见、听见与想象}
+  language: {name: 语言, dye: "#ff5583", note: 从序列到大语言模型}
+  mind:     {name: 心智, dye: "#ffe25a", note: 对齐、推理与行动}
+  horizon:  {name: 边界, dye: "#b18cff", note: 算力、安全与下一个前沿}
+regions:
+  history:    {lobe: roots,    name: 思想与历史,   en: History of AI}
+  math:       {lobe: roots,    name: 数学根基,     en: Mathematical Foundations}
+  symbolic:   {lobe: roots,    name: 符号与搜索,   en: Symbolic AI & Search}
+  classic:    {lobe: learning, name: 经典机器学习, en: Classical Machine Learning}
+  neural:     {lobe: learning, name: 神经网络基础, en: Neural Networks & Training}
+  rl:         {lobe: learning, name: 强化学习,     en: Reinforcement Learning}
+  vision:     {lobe: senses,   name: 计算机视觉,   en: Computer Vision}
+  generative: {lobe: senses,   name: 生成模型,     en: Generative Models}
+  multimodal: {lobe: senses,   name: 多模态,       en: Multimodal AI}
+  sequence:   {lobe: language, name: 序列与注意力, en: Sequences & Attention}
+  pretrain:   {lobe: language, name: 预训练语言模型, en: Pretrained Language Models}
+  llm:        {lobe: language, name: 大模型架构,   en: Frontier LLM Architecture}
+  alignment:  {lobe: mind,     name: 后训练与对齐, en: Post-training & Alignment}
+  reasoning:  {lobe: mind,     name: 推理与思考,   en: Reasoning & Test-time Compute}
+  agents:     {lobe: mind,     name: 智能体,       en: Agents & Applications}
+  systems:    {lobe: horizon,  name: 算力与系统,   en: Compute & Systems}
+  safety:     {lobe: horizon,  name: 可解释与安全, en: Interpretability, Safety & Society}
+  frontier:   {lobe: horizon,  name: 具身与科学前沿, en: Embodied AI, World Models & Science}

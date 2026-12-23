@@ -1,0 +1,10 @@
+.rm-ask { font: 400 17px/1.7 var(--display); margin-bottom: 14px; }
+.rm-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.rm-card { text-align: left; background: var(--paper-3); color: var(--ink); padding: 14px 16px; border-radius: 4px 20px 4px 20px; font-size: 14px; line-height: 1.7; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; transition: background .2s; } .rm-card:hover { background: #fff; } .rm-card b { font-weight: 500; color: var(--nissl); font-size: 13px; }
+.rm-sub { font: 400 19px/1.3 var(--display); margin: 26px 0 8px; }
+.rm-w { display: grid; grid-template-columns: 5.5em 1fr 3em; gap: 6px 10px; align-items: center; font-size: 13.5px; font-variant-numeric: tabular-nums; } .rm-w output { text-align: right; }
+.rm-track { position: relative; height: 14px; background: var(--field); border-radius: 2px 8px; } .rm-track i { position: absolute; top: 0; bottom: 0; transition: left .3s var(--ease), width .3s var(--ease); border-radius: 2px 6px; } .rm-track::after { content: ''; position: absolute; left: 50%; top: -2px; bottom: -2px; width: 1px; background: var(--haze); }
+.rm-out { background: var(--field); padding: 14px 16px; border-radius: 4px 20px 4px 20px; margin-top: 12px; min-height: 9em; line-height: 1.8; } .rm-out .praise { color: #ffe25a; } .rm-out .sure { color: #ff9d45; } .rm-out .fill { color: var(--mist); }
+.rm-key { font-size: 13px; color: var(--haze); margin-top: 6px; } .rm-key span + span { margin-left: 16px; }
+.rm-say { font: 400 17px/1.65 var(--display); margin: 14px 0; }
+@media (max-width: 480px) { .rm-card { padding: 12px; font-size: 13.5px; } .rm-pair { gap: 8px; } }

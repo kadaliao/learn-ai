@@ -1,0 +1,18 @@
+.lab:has(.elz-wrap) { container-type: inline-size; }
+.elz-wrap { display: grid; gap: 18px; } .elz-open { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+.elz-chat { min-width: 0; }
+.elz-chat ol { height: 280px; overflow-y: auto; padding: 14px 16px; background: var(--field); border-radius: 4px 20px 4px 20px; }
+.elz-chat li + li { margin-top: 12px; }
+.elz-me { color: var(--haze); line-height: 1.7; font-size: 14.5px; } .elz-me::before { content: '你　'; color: var(--mist); }
+.elz-it { display: block; text-align: left; font: 400 18px/1.6 var(--display); color: #4dffa1; padding: 2px 0; } .elz-it:hover, .elz-it[aria-pressed='true'] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.elz-it i { display: inline-block; width: 9px; height: 18px; margin-left: 2px; background: #4dffa1; vertical-align: -3px; }
+.elz-chat form { display: flex; gap: 8px; margin-top: 10px; } .elz-chat form input { flex: 1; min-width: 0; height: 42px; font-size: 16px; } .elz-chat form .lab-btn { min-height: 42px; }
+.elz-try { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 8px; } .elz-try button { min-height: 32px; font-size: 13px; color: var(--haze); border-bottom: 1px dashed var(--mist); } .elz-try button:hover { color: var(--glow); }
+.elz-guts { min-width: 0; font-size: 13px; color: var(--haze); }
+.elz-guts dl > div { position: relative; padding: 0 0 12px 18px; border-left: 1.5px solid var(--lab-line); margin-left: 5px; } .elz-guts dl > div::before { content: ''; position: absolute; left: -5.5px; top: 6px; width: 9px; height: 9px; border-radius: 50% 40% 50% 60%; background: #ffe25a; }
+.elz-guts dd { margin-top: 2px; color: var(--glow); font-size: 14px; line-height: 1.7; } .elz-guts dd span { margin-right: 12px; } .elz-guts sub { color: var(--mist); margin-left: 2px; font-size: 11px; } .elz-guts code { font-family: var(--text); color: #5cc8ff; }
+.elz-wrap mark { background: #ffe25a; color: var(--field); padding: 0 4px; border-radius: 2px 6px 2px 6px; }
+.elz-guts .elz-win { color: #ffe25a; font-weight: 600; }
+.elz-guts ul { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 4px; }
+.elz-say { margin-top: 14px; padding-left: 14px; border-left: 2px solid var(--dye); font-size: 14.5px; line-height: 1.7; min-height: 3.4em; }
+@container (max-width: 520px) { .elz-open { grid-template-columns: minmax(0, 1fr); } }

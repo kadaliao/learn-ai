@@ -1,0 +1,7 @@
+.sr-lane { background: var(--field); border-radius: 4px 18px 4px 18px; padding: 12px 14px; margin-bottom: 10px; }
+.sr-head { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; color: var(--haze); margin-bottom: 4px; } .sr-head b { color: var(--glow); font-weight: 500; font-variant-numeric: tabular-nums; }
+.sr-text { font: 400 17px/1.9 var(--display); min-height: 8em; }
+.sr-text .ok { color: #4dffa1; } .sr-text .draft { color: #ff9d45; border-bottom: 1.5px dashed #ff9d45; } .sr-text s { color: #ff5583; text-decoration-thickness: 2px; margin: 0 2px; font-size: 15px; } .sr-text .ghost { color: transparent; }
+.sr-key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--haze); } .sr-key span::before { content: ''; display: inline-block; width: 10px; height: 10px; border-radius: 2px 5px; background: var(--c); margin-right: 6px; }
+.sr-say { font: 400 17px/1.65 var(--display); margin: 14px 0; }
+@media (max-width: 480px) { .sr-text { font-size: 15.5px; } }

@@ -1,0 +1,5 @@
+.pc-say { font: 400 17px/1.6 var(--display); margin-top: 14px; min-height: 3.2em; }
+.pc-cv { cursor: crosshair; border-radius: 4px 18px 4px 18px; background: #0b0820; }
+.pc-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; font-size: 13.5px; color: var(--haze); }
+.pc-dot { display: inline-block; width: 10px; height: 10px; margin-right: 7px; border-radius: 50%; background: var(--c); } .pc-dot.sq { border-radius: 2px; } .lab-btn[aria-pressed='true'] .pc-dot { background: var(--field); }
+.lab .pc-net { width: 100%; max-width: 560px; margin: 14px auto 0; touch-action: pan-y; } .pc-net text { font: 13px var(--text); fill: var(--glow); font-variant-numeric: tabular-nums; } .pc-net .dim { fill: var(--haze); }

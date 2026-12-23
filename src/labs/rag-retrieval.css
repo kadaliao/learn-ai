@@ -1,0 +1,14 @@
+.rr-q { display: flex; gap: 8px; } .lab .rr-q input { flex: 1; min-width: 0; font-size: 16px; }
+.rr-ex { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 16px; }
+.rr-ex button { font-size: 13px; color: var(--haze); border-bottom: 1px solid var(--lab-line); min-height: 30px; margin-right: 8px; } .rr-ex button:hover, .rr-ex button[aria-pressed='true'] { color: var(--glow); border-color: var(--dye); }
+.rr-steps { display: grid; grid-template-columns: repeat(4, 1fr); border-bottom: 1.5px solid var(--lab-line); margin-bottom: 14px; }
+.rr-steps button { min-height: 44px; font-size: 14px; color: var(--haze); position: relative; } .rr-steps button[aria-selected='true'] { color: var(--glow); } .rr-steps button[aria-selected='true']::after { content: ''; position: absolute; inset: auto 12% -1.5px; height: 3px; background: var(--dye); border-radius: 3px; }
+.rr-stage { min-height: 300px; font-size: 13.5px; line-height: 1.75; }
+.rr-doc { margin-bottom: 12px; } .rr-doc h4 { font: 400 16px/1.5 var(--display); margin: 0; }
+.rr-chunk { box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 2px 3px; border-radius: 2px 7px; background: #2b2157; margin-right: 3px; } .rr-chunk:nth-of-type(even) { background: #1c3a52; }
+.rr-gold { color: #ffe25a; }
+.rr-item { display: grid; grid-template-columns: 26px 1fr; gap: 4px 10px; padding: 9px 0; border-bottom: 1px solid var(--lab-line); } .rr-item > b { font: 400 20px/1.2 var(--display); color: var(--mist); } .rr-item.in > b { color: var(--dye); } .rr-item:not(.in) p { color: var(--mist); }
+.rr-bars { display: grid; grid-template-columns: auto 1fr auto; gap: 0 8px; align-items: center; font-size: 12px; color: var(--haze); line-height: 1.5; font-variant-numeric: tabular-nums; } .rr-bars i { display: block; height: 6px; border-radius: 1px 4px; min-width: 1px; }
+.rr-prompt { background: var(--field); padding: 14px; border-radius: 4px 18px 4px 18px; white-space: pre-wrap; font: 13px/1.8 var(--mono); } .rr-prompt em { font-style: normal; color: var(--dye); }
+.rr-say { font: 400 17px/1.65 var(--display); margin: 14px 0; }
+.rr-stage svg text { font-size: 12.5px; }

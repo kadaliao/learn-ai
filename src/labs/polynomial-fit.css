@@ -1,0 +1,4 @@
+.pf-say { font: 400 17px/1.6 var(--display); margin-top: 14px; min-height: 3.2em; }
+.pf-cv { cursor: grab; border-radius: 4px 18px 4px 18px; background: #0b0820; }
+.lab .pf-u { margin-top: 12px; cursor: ew-resize; }
+.pf-key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--haze); margin-top: 8px; font-variant-numeric: tabular-nums; } .pf-key i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; } .pf-key b { color: var(--glow); font-weight: 600; margin-left: 5px; }

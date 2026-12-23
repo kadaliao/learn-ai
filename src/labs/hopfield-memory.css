@@ -1,0 +1,6 @@
+.hm-say { font: 400 17px/1.6 var(--display); margin-top: 14px; min-height: 3.2em; }
+.hm-top { display: flex; flex-wrap: wrap; gap: 18px 24px; } .hm-main { width: min(100%, 300px); margin: 0 auto; } .hm-main canvas { cursor: crosshair; } .hm-side { flex: 1 1 220px; min-width: 0; }
+.hm-side p { font-size: 13px; color: var(--haze); margin-bottom: 8px; } .lab .hm-pan { touch-action: pan-y; }
+.hm-mem { display: flex; flex-wrap: wrap; gap: 10px; }
+.hm-mem > div { width: 62px; font-size: 12px; color: var(--haze); text-align: center; font-variant-numeric: tabular-nums; } .hm-mem button { display: block; width: 62px; padding: 5px; border-radius: 4px 14px 4px 14px; background: var(--field); opacity: .45; } .hm-mem button[aria-pressed='true'] { opacity: 1; box-shadow: inset 0 0 0 1.5px var(--dye); }
+.hm-mem svg { width: 100%; } .hm-mem u { display: block; height: 5px; margin-top: 5px; background: var(--field); border-radius: 1px 4px 1px 4px; overflow: hidden; } .hm-mem u::before { content: ''; display: block; height: 100%; width: calc(var(--m) * 100%); background: var(--c); }

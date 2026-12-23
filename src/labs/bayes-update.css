@@ -1,0 +1,10 @@
+.bu-say { font: 400 17px/1.6 var(--display); margin-top: 14px; min-height: 3.2em; }
+.lab .bu-cv { touch-action: pan-y; }
+.bu-ask { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 0 0 14px; font-size: 14.5px; }
+.bu-ask span { flex: 1 1 100%; }
+.bu-key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; font-size: 13px; color: var(--haze); font-variant-numeric: tabular-nums; }
+.bu-key i { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.bu-key b { color: var(--glow); font-weight: 600; margin-left: 4px; }
+.bu-frac { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 14px; font-variant-numeric: tabular-nums; }
+.bu-frac strong { font: 400 40px/1.1 var(--display); color: var(--yellow, #ffe25a); }
+.bu-frac .q { display: inline-grid; text-align: center; font-size: 14px; } .bu-frac .q > :first-child { border-bottom: 1px solid var(--mist); padding: 0 6px 3px; } .bu-frac .q > :last-child { padding-top: 3px; }

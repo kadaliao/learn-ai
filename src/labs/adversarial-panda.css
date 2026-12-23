@@ -1,0 +1,6 @@
+.ap-pick { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; } .ap-pick .lab-btn { min-width: 40px; padding: 0 11px; }
+.ap-names { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; text-align: center; font-size: 13px; color: var(--haze); margin-top: 8px; line-height: 1.5; } .ap-names b { display: block; font: 400 19px/1.4 var(--display); color: var(--glow); } .ap-names .flip { color: #ff7a9d; }
+.ap-bars { display: grid; grid-template-columns: 4em 1fr 3.2em; gap: 6px 10px; align-items: center; margin-top: 16px; font-size: 13.5px; font-variant-numeric: tabular-nums; } .ap-bars div { background: var(--field); border-radius: 2px 7px; } .ap-bars i { display: block; height: 7px; border-radius: 1px 5px; transition: width .15s; } .ap-bars output { text-align: right; }
+.ap-key { font-size: 13px; color: var(--haze); margin-top: 8px; }
+.ap-say { font: 400 17px/1.65 var(--display); margin: 14px 0; min-height: 3.3em; }
+.ap-t { display: flex; align-items: center; gap: 8px; color: var(--haze); }

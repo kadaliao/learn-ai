@@ -1,0 +1,16 @@
+.sd-sent { font: 400 23px/1.6 var(--display); min-height: 2.6em; } .sd-sent span { color: var(--haze); } .sd-sent b { font-weight: 400; } .sd-sent .sd-odd { color: #ff9d45; }
+.sd-sent i { font-style: normal; padding: 0 .35em; margin-left: .1em; border-bottom: 2px dashed #ffe25a; color: #ffe25a; }
+.sd-chart > div { display: grid; grid-template-columns: 8.2em 1fr 5.4em; gap: 10px; align-items: center; font-size: 13.5px; line-height: 1; height: 26px; }
+.sd-chart span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; line-height: 1.5; } .sd-chart i { position: relative; height: 15px; } .sd-chart b { position: absolute; inset: 0 auto 0 0; border-radius: 1px 7px 7px 1px; transition: width .35s var(--ease); }
+.sd-chart u, .sd-key i { border: 1px dashed var(--mist); border-radius: 1px 7px 7px 1px; } .sd-chart u { position: absolute; inset: 0 auto 0 0; }
+.sd-chart em { font-style: normal; color: var(--haze); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sd-cut span { text-decoration: line-through; color: var(--mist); } .sd-cut em { color: #ff5583; font-size: 12px; } .sd-hit span { color: #ffe25a; }
+.sd-key { font-size: 12px; color: var(--mist); margin-top: 4px; } .sd-key i { display: inline-block; width: 22px; height: 10px; vertical-align: -1px; margin-right: 4px; }
+.sd-die { margin-top: 14px; font-size: 13px; color: var(--haze); } .sd-die p { margin-top: 6px; }
+.sd-strip { position: relative; display: flex; height: 30px; background: var(--field); } .sd-strip i { overflow: hidden; white-space: nowrap; text-align: center; font: 500 12px/30px var(--text); color: var(--field); transition: width .35s var(--ease); }
+.sd-strip > b { position: absolute; top: -7px; bottom: -7px; width: 3px; margin-left: -1.5px; background: var(--glow); outline: 2px solid var(--field); } .sd-fly { animation: sd-fly .55s cubic-bezier(.2, .9, .3, 1); }
+@keyframes sd-fly { 0% { left: 4%; } 30% { left: 96%; } 60% { left: 20%; } }
+.sd-say { margin-top: 12px; padding-left: 14px; border-left: 2px solid var(--dye); font-size: 14.5px; line-height: 1.7; min-height: 3.4em; }
+.sd-log { margin-top: 16px; } .sd-log li { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; padding: 5px 0; border-top: 1px solid var(--lab-line); font-size: 14px; } .sd-log code { font: 12px var(--mono); color: var(--dye); } .sd-log em { font-style: normal; font-size: 12px; color: #ff9d45; }
+.lab:has(.sd-chart) { container-type: inline-size; }
+@container (max-width: 420px) { .sd-chart > div { grid-template-columns: 6.6em 1fr 5em; gap: 6px; font-size: 12.5px; } .sd-sent { font-size: 20px; } }

@@ -1,0 +1,4 @@
+.dp-key { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 13px; color: var(--haze); margin: 8px 0 12px; } .dp-key span::before { content: ''; display: inline-block; width: 16px; height: 0; border-top: 3px var(--s, solid) var(--c); margin-right: 7px; vertical-align: middle; }
+.dp-say { font: 400 17px/1.65 var(--display); margin: 14px 0; min-height: 3.3em; }
+.dp-stage canvas { cursor: grab; } .dp-stage canvas:active { cursor: grabbing; }
+.dp-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }

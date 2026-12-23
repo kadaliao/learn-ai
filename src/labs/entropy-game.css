@@ -1,0 +1,19 @@
+.eg-say { font: 400 17px/1.6 var(--display); margin-top: 14px; min-height: 3.2em; }
+.eg-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; align-items: center; font-size: 13.5px; color: var(--haze); }
+.eg-bars { display: flex; gap: clamp(8px, 3vw, 20px); }
+.eg-col { flex: 1; min-width: 0; text-align: center; font-size: 13px; color: var(--haze); font-variant-numeric: tabular-nums; }
+.eg-track { position: relative; height: 190px; border-radius: 4px 14px 4px 14px; background: var(--field); cursor: ns-resize; touch-action: none; overflow: hidden; margin-bottom: 6px; }
+.eg-fill { position: absolute; inset: auto 0 0; background: var(--dye); border-top: 3px solid var(--glow); }
+.eg-goal { position: absolute; inset: auto 0 0; border-top: 2px dashed #ffe25a; background: repeating-linear-gradient(135deg, #ffe25a26 0 2px, transparent 2px 8px); pointer-events: none; }
+.eg-col strong { display: block; color: var(--glow); font-weight: 500; }
+.eg-sum { margin-top: 18px; font-size: 13.5px; color: var(--haze); }
+.eg-sum > div { display: flex; height: 34px; margin: 6px 0; border-radius: 3px 12px 3px 12px; overflow: hidden; background: var(--field); }
+.eg-sum i { display: flex; align-items: center; padding-left: 8px; font-style: normal; white-space: nowrap; overflow: hidden; color: var(--field); font-size: 13px; min-width: 0; }
+.eg-zoo { display: grid; grid-template-columns: repeat(auto-fill, minmax(66px, 1fr)); gap: 7px; }
+.eg-zoo button { min-height: 44px; border-radius: 5px 16px 5px 16px; background: var(--field-3); font: 400 17px var(--display); transition: opacity .3s, background .2s; }
+.eg-zoo button:nth-child(3n) { border-radius: 16px 6px 14px 5px; } .eg-zoo button:hover { background: #35296a; }
+.eg-zoo button:disabled { opacity: .22; text-decoration: line-through; cursor: default; } .eg-zoo button.win { opacity: 1; background: #ffe25a; color: var(--field); text-decoration: none; }
+.eg-qs { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px 14px; margin-top: 16px; }
+.eg-qs button { position: relative; display: flex; justify-content: space-between; gap: 8px; min-height: 40px; align-items: center; text-align: left; font-size: 14px; border-bottom: 1px solid var(--lab-line); }
+.eg-qs button:not(:disabled):hover { color: var(--dye); } .eg-qs button:disabled { color: var(--haze); cursor: default; }
+.eg-qs small { font-size: 12.5px; color: var(--haze); font-variant-numeric: tabular-nums; white-space: nowrap; } .eg-qs u { position: absolute; left: 0; bottom: -1px; height: 2px; background: #ffe25a; }

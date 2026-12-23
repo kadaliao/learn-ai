@@ -1,0 +1,4 @@
+.gq-say { font: 400 17px/1.65 var(--display); margin-top: 14px; min-height: 3.3em; }
+.gq-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; }
+.gq-row > span { color: var(--haze); font-size: 13.5px; }
+.gq-stage canvas { cursor: crosshair; }

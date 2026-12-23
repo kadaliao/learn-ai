@@ -1,0 +1,10 @@
+.ck-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.ck-math { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin: 16px 0; }
+.ck-math > b { font-weight: 400; color: var(--haze); }
+.ck-grid { display: grid; grid-template-columns: repeat(3, 38px); gap: 3px; font-variant-numeric: tabular-nums; }
+.ck-grid i { display: grid; place-items: center; height: 36px; border-radius: 3px; font-style: normal; font-size: 12.5px; }
+.ck-grid input { width: 38px; height: 36px; padding: 0; text-align: center; background: var(--field); border: 1px solid var(--lab-line); border-radius: 3px; font-weight: 600; appearance: textfield; -moz-appearance: textfield; }
+.ck-grid input::-webkit-inner-spin-button { display: none; }
+.ck-sum { display: grid; font-size: 12.5px; color: var(--haze); line-height: 1.5; }
+.ck-sum strong { font: 400 30px/1.2 var(--display); }
+.ck-say { padding-left: 14px; border-left: 2px solid var(--dye); font-size: 14.5px; line-height: 1.7; }

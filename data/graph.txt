@@ -1,0 +1,172 @@
+# region: id | 标题 | English | 年份 | 重要度1-3 | 前置(逗号分隔) | 覆盖要点
+@math
+linear-algebra | 线性代数：空间的语言 | Linear Algebra | 1844 | 3 | | 向量/矩阵是变换、点积与相似度、特征分解、SVD、低秩近似、张量形状
+calculus | 微积分与链式法则 | Calculus & Chain Rule | 1676 | 3 | | 导数、偏导、梯度、雅可比、链式法则、泰勒展开、Hessian
+probability | 概率与贝叶斯 | Probability & Bayes | 1763 | 3 | calculus | 随机变量、条件概率、贝叶斯定理、期望方差、常见分布、大数定律
+statistics | 统计推断与最大似然 | Statistical Inference & MLE | 1922 | 2 | probability | MLE、MAP、偏差/方差、置信区间、假设检验、Bootstrap
+information-theory | 信息论：熵与惊奇 | Information Theory | 1948 | 3 | probability | 熵、交叉熵、KL 散度、互信息、编码、为何交叉熵是分类损失
+optimization | 优化与梯度下降 | Optimization & Gradient Descent | 1847 | 3 | calculus, linear-algebra | 凸与非凸、GD/SGD、学习率、动量、鞍点、约束与拉格朗日
+computability | 可计算性与复杂度 | Computability & Complexity | 1936 | 1 | | 图灵机、停机问题、P/NP、为何 AI 难题多是搜索与近似
+graph-theory | 图论与网络结构 | Graph Theory | 1736 | 1 | linear-algebra | 图、邻接矩阵、最短路、拉普拉斯、PageRank、DAG 与依赖
+@history
+mcculloch-pitts | 第一个神经元模型 | McCulloch–Pitts Neuron | 1943 | 2 | computability | 逻辑阈值单元、Cajal 神经元学说、Hebb 学习、控制论
+turing-test | 图灵测试与机器思维 | Turing Test | 1950 | 2 | computability | 模仿游戏、反驳意见、中文房间、2025 年 LLM 图灵测试研究
+dartmouth | 达特茅斯会议 | Dartmouth Workshop | 1956 | 2 | turing-test, mcculloch-pitts | 1956 命名、逻辑理论家、早期乐观、两条路线之争
+eliza | ELIZA 与早期对话程序 | ELIZA | 1966 | 1 | dartmouth | 模式匹配、ELIZA 效应、SHRDLU、拟人化陷阱
+ai-winters | 两次 AI 寒冬 | AI Winters | 1974 | 2 | dartmouth, perceptron | Lighthill 报告、感知机之争、专家系统泡沫、教训
+connectionism | 联结主义复兴 | Connectionist Revival | 1986 | 2 | ai-winters | PDP 学派、反向传播普及、Hopfield/Boltzmann、与符号主义论战
+deep-blue-alphago | 从深蓝到 AlphaGo | Deep Blue to AlphaGo | 1997 | 2 | ai-winters, minimax | 1997 深蓝、2011 Watson、2016 AlphaGo、第 37 手的意义
+imagenet-moment | ImageNet 时刻 | The ImageNet Moment | 2012 | 3 | connectionism | 李飞飞与数据集、AlexNet、GPU、数据+算力+算法三要素、错误率变化
+bitter-lesson | 苦涩的教训 | The Bitter Lesson | 2019 | 2 | imagenet-moment, deep-blue-alphago | Sutton 论点、搜索与学习、反对意见、与缩放定律关系
+chatgpt-moment | ChatGPT 时刻与大模型时代 | The ChatGPT Era | 2022 | 3 | bitter-lesson, transformer | 2022.11 发布、用户增长、开源浪潮、DeepSeek 时刻、2024 诺贝尔奖、2025-2026 大事
+@symbolic
+logic-reasoning | 逻辑与自动推理 | Logic & Automated Reasoning | 1958 | 2 | computability | 命题/一阶逻辑、归结、LISP/Prolog、SAT/SMT 求解
+search-astar | 搜索：从盲目到 A* | Search & A* | 1968 | 2 | graph-theory | BFS/DFS、UCS、启发式、A* 可采纳性、IDA*
+minimax | 博弈搜索与 Alpha-Beta | Minimax & Alpha–Beta | 1950 | 2 | search-astar | 极小极大、剪枝、评估函数、香农的象棋论文、深蓝
+expert-systems | 专家系统 | Expert Systems | 1965 | 1 | logic-reasoning | DENDRAL、MYCIN、规则引擎、知识获取瓶颈、XCON
+knowledge-graphs | 知识表示与知识图谱 | Knowledge Representation & Graphs | 1984 | 2 | expert-systems, graph-theory | 语义网络、框架、Cyc、本体、三元组、Google 知识图谱、与 LLM 结合
+planning | 自动规划 | Automated Planning | 1971 | 1 | search-astar, logic-reasoning | STRIPS、PDDL、HTN、框架问题、与 LLM agent 规划的联系
+bayesian-networks | 贝叶斯网络与因果 | Bayesian Networks & Causality | 1985 | 2 | probability, graph-theory | DAG 因子分解、d-分离、推断、Pearl 因果阶梯、do 算子
+hmm | 隐马尔可夫模型 | Hidden Markov Models | 1966 | 2 | bayesian-networks | 马尔可夫链、前向/Viterbi/Baum-Welch、语音识别时代
+@classic
+linear-regression | 线性回归 | Linear Regression | 1805 | 3 | linear-algebra, statistics, optimization | 最小二乘、正规方程、岭/Lasso、几何解释、残差
+logistic-regression | 逻辑回归与 Softmax | Logistic Regression & Softmax | 1958 | 3 | linear-regression, information-theory | sigmoid、对数几率、交叉熵、softmax、决策边界、校准
+generalization | 泛化、过拟合与正则化 | Generalization & Regularization | 1970 | 3 | statistics, linear-regression | 训练/验证/测试、偏差方差、交叉验证、L1/L2、双下降、数据泄漏
+evaluation-metrics | 评估指标 | Evaluation Metrics | 1979 | 2 | logistic-regression | 混淆矩阵、精确率/召回率/F1、ROC/PR、不平衡、校准、Goodhart 定律
+svm-kernels | 支持向量机与核技巧 | SVM & Kernels | 1992 | 2 | logistic-regression, generalization | 最大间隔、支持向量、对偶、核函数、RBF
+decision-trees | 决策树 | Decision Trees | 1984 | 2 | information-theory | 信息增益/基尼、剪枝、可解释性、CART/ID3
+ensembles | 集成学习：森林与 Boosting | Ensembles & Boosting | 2001 | 2 | decision-trees, generalization | bagging、随机森林、AdaBoost、GBDT/XGBoost/LightGBM、表格数据为王
+clustering | 聚类 | Clustering | 1957 | 2 | linear-algebra, statistics | k-means、k-means++、层次聚类、DBSCAN、GMM 与 EM
+dimensionality-reduction | 降维与流形 | Dimensionality Reduction | 1901 | 2 | linear-algebra | PCA、t-SNE、UMAP、维度灾难、可视化误读
+recommender | 推荐系统 | Recommender Systems | 1992 | 2 | dimensionality-reduction, logistic-regression | 协同过滤、矩阵分解、召回/排序、双塔、CTR 深度模型、生成式推荐
+@neural
+perceptron | 感知机 | Perceptron | 1958 | 3 | mcculloch-pitts, linear-algebra | Rosenblatt、学习规则、线性可分、XOR 困境、收敛定理
+mlp | 多层感知机与万能逼近 | MLP & Universal Approximation | 1989 | 3 | perceptron, logistic-regression | 隐藏层、非线性、万能逼近、深度 vs 宽度、表征
+backprop | 反向传播 | Backpropagation | 1986 | 3 | mlp, calculus, optimization | 计算图、链式法则、前向/反向、自动微分、历史优先权（Linnainmaa/Werbos/Rumelhart）
+activations | 激活函数 | Activation Functions | 2010 | 2 | mlp | sigmoid/tanh/ReLU/GELU/SwiGLU、梯度消失、死亡 ReLU
+initialization-normalization | 初始化与归一化 | Initialization & Normalization | 2015 | 2 | backprop, activations | Xavier/He、BatchNorm、LayerNorm、RMSNorm、训练稳定
+optimizers | 现代优化器 | Modern Optimizers | 2014 | 3 | backprop | Momentum、RMSProp、Adam、AdamW、学习率调度、Muon、大批量
+regularization-dl | 深度网络正则化 | Deep Regularization | 2014 | 2 | generalization, backprop | Dropout、权重衰减、数据增强、早停、标签平滑、隐式正则
+residual | 残差连接与极深网络 | Residual Connections | 2015 | 3 | initialization-normalization | 退化问题、跳连、梯度高速公路、Highway、Pre-norm、残差流
+hopfield-boltzmann | Hopfield 网络与玻尔兹曼机 | Hopfield & Boltzmann Machines | 1982 | 2 | perceptron, probability | 能量函数、联想记忆、RBM、深度信念网络、2024 诺贝尔物理奖、现代 Hopfield 与注意力
+representation-learning | 表征学习 | Representation Learning | 2006 | 2 | mlp, dimensionality-reduction | 自编码器、分布式表示、迁移学习、逐层预训练、微调
+graph-neural-networks | 图神经网络 | Graph Neural Networks | 2017 | 2 | backprop, graph-theory | 消息传递、GCN/GAT/GraphSAGE、过平滑、几何深度学习、应用
+@rl
+mdp | 马尔可夫决策过程 | Markov Decision Processes | 1957 | 3 | probability | 状态/动作/奖励、折扣、贝尔曼方程、策略/价值迭代
+bandits | 多臂老虎机：探索与利用 | Multi-armed Bandits | 1952 | 2 | statistics | ε-greedy、UCB、Thompson 采样、遗憾、A/B 测试
+q-learning | 时序差分与 Q-learning | TD & Q-learning | 1989 | 3 | mdp, bandits | TD 误差、SARSA vs Q、on/off-policy、多巴胺类比
+dqn | 深度 Q 网络 | Deep Q-Network | 2013 | 2 | q-learning, cnn | Atari、经验回放、目标网络、Double/Dueling、Rainbow
+policy-gradient | 策略梯度与 Actor-Critic | Policy Gradient & Actor–Critic | 1992 | 3 | mdp, backprop | REINFORCE、基线、优势函数、A3C、GAE
+ppo | PPO 与稳定策略优化 | PPO | 2017 | 3 | policy-gradient | TRPO、裁剪目标、KL 约束、实现细节、为何成为 RLHF 标配
+mcts-alphazero | MCTS 与 AlphaZero | MCTS & AlphaZero | 2017 | 3 | policy-gradient, minimax, residual | UCT、AlphaGo→Zero→AlphaZero→MuZero、自我对弈
+model-based-rl | 基于模型的强化学习 | Model-based RL | 1991 | 2 | q-learning, policy-gradient | Dyna、规划、Dreamer 系列、想象中学习、样本效率
+offline-imitation | 离线 RL 与模仿学习 | Offline RL & Imitation | 2011 | 2 | policy-gradient | 行为克隆、DAgger、逆 RL、分布外、CQL、Decision Transformer
+@vision
+convolution | 卷积与图像特征 | Convolution | 1980 | 3 | linear-algebra | 卷积核、边缘检测、平移等变、Neocognitron、Hubel & Wiesel、SIFT/HOG
+cnn | 卷积神经网络 | Convolutional Neural Networks | 1998 | 3 | convolution, backprop | LeNet、池化、感受野、参数共享、特征层级
+deep-cnn-architectures | CNN 架构演化 | CNN Architectures | 2012 | 3 | cnn, residual | AlexNet/VGG/Inception/ResNet/EfficientNet/ConvNeXt
+object-detection | 目标检测 | Object Detection | 2014 | 2 | deep-cnn-architectures | R-CNN 系列、YOLO、锚框、NMS、IoU、mAP、DETR
+segmentation | 图像分割与 SAM | Segmentation & SAM | 2015 | 2 | object-detection | 语义/实例/全景、FCN、U-Net、Mask R-CNN、SAM 系列
+vision-transformer | 视觉 Transformer | Vision Transformer | 2020 | 3 | transformer, deep-cnn-architectures | 图像块、归纳偏置与数据量、Swin、混合架构
+self-supervised-vision | 自监督视觉 | Self-supervised Vision | 2020 | 2 | vision-transformer, representation-learning | SimCLR/MoCo、BYOL、MAE、DINO/DINOv2/v3、JEPA
+three-d-vision | 三维视觉：NeRF 与高斯泼溅 | 3D Vision: NeRF & Gaussian Splatting | 2020 | 2 | deep-cnn-architectures, linear-algebra | 相机模型、多视几何、NeRF、3DGS、DUSt3R/VGGT
+@generative
+autoregressive | 自回归生成 | Autoregressive Generation | 2016 | 2 | probability, mlp | 链式法则分解、PixelCNN、WaveNet、似然训练、教师强制
+vae | 变分自编码器 | Variational Autoencoder | 2013 | 3 | representation-learning, information-theory | ELBO、重参数化、潜空间、β-VAE、VQ-VAE
+gan | 生成对抗网络 | Generative Adversarial Networks | 2014 | 3 | cnn, information-theory | 极小极大博弈、模式崩溃、WGAN、StyleGAN、CycleGAN、深伪
+diffusion | 扩散模型 | Diffusion Models | 2020 | 3 | vae, residual | 前向加噪、反向去噪、DDPM/DDIM、噪声预测、热力学来源
+score-flow-matching | 分数匹配与流匹配 | Score & Flow Matching | 2022 | 2 | diffusion | 分数函数、SDE/ODE 统一视角、流匹配、rectified flow、一致性模型/少步生成
+guidance-control | 引导与可控生成 | Guidance & Control | 2022 | 2 | diffusion | 分类器引导、CFG、ControlNet、LoRA 风格、图像编辑
+text-to-image | 文生图：潜空间扩散 | Latent Diffusion & Text-to-Image | 2022 | 3 | guidance-control, clip | Stable Diffusion、文本编码、DiT、Midjourney/FLUX、原生多模态自回归图像生成
+video-generation | 视频生成 | Video Generation | 2024 | 2 | text-to-image, score-flow-matching | 时空 patch、Sora、Veo、可灵/Seedance/Wan、一致性、音画同步、世界模拟争议
+@multimodal
+clip | CLIP：图文对齐 | CLIP & Contrastive Alignment | 2021 | 3 | vision-transformer, self-supervised-vision | InfoNCE、共享嵌入空间、零样本分类、SigLIP、局限
+vlm | 视觉语言模型 | Vision-Language Models | 2023 | 3 | clip, instruction-tuning | Flamingo、BLIP-2、LLaVA、投影层、动态分辨率、Qwen-VL/GPT/Gemini
+speech-recognition | 语音识别 | Speech Recognition | 2014 | 2 | hmm, seq2seq | 频谱、HMM-GMM、CTC、RNN-T、wav2vec、Whisper
+speech-synthesis | 语音合成与音频生成 | Speech & Audio Generation | 2016 | 2 | speech-recognition, autoregressive | WaveNet、Tacotron、声码器、神经音频编解码、VALL-E、音乐生成、声音克隆伦理
+native-multimodal | 原生全模态模型 | Native Omni-modal Models | 2024 | 3 | vlm, speech-synthesis, text-to-image | 早/晚融合、GPT-4o、Gemini、统一 token、实时语音、理解与生成统一
+document-gui-understanding | 文档与界面理解 | Document & GUI Understanding | 2024 | 2 | vlm | OCR 演化、版面分析、图表问答、屏幕 grounding、DeepSeek-OCR 光学压缩
+video-understanding | 视频理解 | Video Understanding | 2023 | 2 | vlm | 双流/3D CNN、时序定位、长视频、帧采样、评测
+@sequence
+rnn | 循环神经网络 | Recurrent Neural Networks | 1990 | 3 | backprop | 隐状态、BPTT、梯度消失/爆炸、裁剪、Elman
+lstm | LSTM 与 GRU | LSTM & GRU | 1997 | 3 | rnn | 细胞状态、三门、恒定误差流、GRU、应用、xLSTM
+word-embeddings | 词向量 | Word Embeddings | 2013 | 3 | representation-learning, information-theory | 分布假设、word2vec、负采样、GloVe、类比、偏见
+seq2seq | 序列到序列 | Sequence to Sequence | 2014 | 2 | lstm, word-embeddings | 编码器-解码器、机器翻译、瓶颈、教师强制、束搜索、BLEU
+attention | 注意力机制 | Attention | 2014 | 3 | seq2seq | Bahdanau、对齐、QKV、缩放点积、软检索
+transformer | Transformer | Transformer | 2017 | 3 | attention, residual, initialization-normalization | 自注意力、多头、FFN、编码/解码、因果掩码、复杂度、并行
+positional-encoding | 位置编码 | Positional Encoding | 2021 | 2 | transformer | 正弦、可学习、相对、ALiBi、RoPE、长度外推/YaRN
+state-space-models | 状态空间模型与 Mamba | State Space Models & Mamba | 2023 | 2 | rnn, transformer | S4、选择性、线性注意力、RWKV、Mamba-2/3、混合架构
+@pretrain
+language-modeling | 语言模型：预测下一个词 | Language Modeling | 1951 | 3 | probability, information-theory | n-gram、平滑、困惑度、Bengio 神经语言模型、压缩即智能
+tokenization | 分词与词表 | Tokenization | 2016 | 3 | language-modeling | BPE、WordPiece、SentencePiece、字节级、中文、"strawberry" 问题、无分词器(BLT)
+bert | BERT 与掩码语言模型 | BERT & Masked LM | 2018 | 3 | transformer, tokenization, representation-learning | ELMo、MLM、双向、微调范式、RoBERTa、ModernBERT
+gpt-series | GPT 系列与自回归路线 | The GPT Lineage | 2018 | 3 | transformer, tokenization | GPT-1/2/3、零样本、少样本、规模、GPT-4 之后
+t5-encoder-decoder | T5 与统一文本框架 | T5 & Text-to-Text | 2019 | 1 | bert, gpt-series | text-to-text、span corruption、C4、三种架构对比
+scaling-laws | 缩放定律 | Scaling Laws | 2020 | 3 | gpt-series, statistics | Kaplan、Chinchilla、幂律、数据墙、推理端缩放
+in-context-learning | 上下文学习与涌现 | In-context Learning & Emergence | 2020 | 3 | gpt-series | few-shot、归纳头、贝叶斯解释、涌现争论
+pretraining-data | 预训练数据工程 | Pretraining Data | 2020 | 2 | gpt-series | Common Crawl、去重、质量过滤、FineWeb、合成数据、版权、污染、模型崩溃
+sentence-embeddings | 句向量与文本嵌入 | Text Embeddings | 2019 | 2 | bert, word-embeddings | Sentence-BERT、对比学习、Matryoshka、MTEB、重排器
+@llm
+decoding | 解码与采样 | Decoding & Sampling | 2019 | 3 | gpt-series | 贪心/束搜索、温度、top-k/top-p/min-p、重复惩罚、结构化输出
+efficient-attention | 高效注意力 | Efficient Attention | 2023 | 3 | transformer, kv-cache | MQA/GQA、MLA、滑窗、稀疏注意力(NSA/DSA)、线性混合
+mixture-of-experts | 混合专家模型 | Mixture of Experts | 2021 | 3 | transformer, scaling-laws | 1991 起源、路由、负载均衡、Switch、Mixtral、DeepSeekMoE、专家数量
+long-context | 长上下文 | Long Context | 2024 | 2 | positional-encoding, efficient-attention | 百万 token、lost in the middle、大海捞针、上下文腐烂、位置外推
+model-landscape | 模型版图：开源与闭源 | The Model Landscape | 2023 | 3 | scaling-laws, mixture-of-experts | GPT/Claude/Gemini/Llama/Qwen/DeepSeek/Kimi/GLM/Mistral 谱系，至 2026 年末，开放权重与许可
+llm-evaluation | 大模型评测 | LLM Evaluation | 2021 | 2 | evaluation-metrics, gpt-series | MMLU、GPQA、SWE-bench、ARC-AGI、HLE、竞技场、污染、LLM 当裁判
+training-recipe | 训练一个大模型的完整流程 | Training Recipe End-to-end | 2024 | 2 | scaling-laws, pretraining-data, distributed-training, optimizers | 数据→预训练→中训练→后训练、μP、Muon、loss spike、成本估算
+diffusion-llm | 扩散语言模型与非自回归 | Diffusion Language Models | 2025 | 2 | diffusion, bert | 掩码扩散、LLaDA、Mercury、Gemini Diffusion、并行解码、优劣
+memory-architectures | 记忆与持续学习架构 | Memory & Continual Learning | 2025 | 2 | long-context, state-space-models | 灾难性遗忘、Titans、测试时训练、Nested Learning、外部记忆、Engram
+@alignment
+instruction-tuning | 指令微调 | Instruction Tuning | 2021 | 3 | gpt-series | FLAN、InstructGPT SFT、Self-Instruct、对话模板、LIMA
+rlhf | 人类反馈强化学习 | RLHF | 2022 | 3 | instruction-tuning, ppo | 偏好数据、奖励模型、Bradley-Terry、KL 惩罚、三阶段
+dpo | DPO 与直接偏好优化 | DPO | 2023 | 2 | rlhf | 推导直觉、β、IPO/KTO/SimPO、与 RLHF 取舍
+constitutional-ai | 宪法 AI 与 RLAIF | Constitutional AI & RLAIF | 2022 | 2 | rlhf | 自我批评、AI 反馈、原则、模型规范、审议式对齐
+lora-peft | LoRA 与参数高效微调 | LoRA & PEFT | 2021 | 3 | instruction-tuning, linear-algebra | 低秩、秩与α、QLoRA、适配器、提示微调、何时微调
+distillation | 知识蒸馏 | Knowledge Distillation | 2015 | 2 | logistic-regression, instruction-tuning | 软标签、温度、暗知识、推理蒸馏、在线策略蒸馏、API 蒸馏争议
+reward-hacking | 奖励破解与规范博弈 | Reward Hacking | 2016 | 2 | rlhf | Goodhart、谄媚、规范博弈案例、奖励模型过优化、缓解
+@reasoning
+chain-of-thought | 思维链 | Chain of Thought | 2022 | 3 | in-context-learning | CoT、零样本 CoT、自洽性、为何有效、忠实性
+search-self-consistency | 思维树与多路径搜索 | Tree of Thoughts & Search | 2023 | 2 | chain-of-thought, mcts-alphazero | self-consistency、ToT、best-of-N、束搜索、验证器选优
+process-verifiers | 过程监督与验证器 | Process Supervision & Verifiers | 2023 | 2 | chain-of-thought, rlhf | ORM vs PRM、Let's Verify、生成式验证器、可验证奖励
+reasoning-models | 推理模型：o1 与 R1 | Reasoning Models | 2024 | 3 | process-verifiers, search-self-consistency, grpo-rlvr | o1、DeepSeek-R1、思考 token、aha moment、混合推理、2025-2026 进展
+grpo-rlvr | GRPO 与可验证奖励 RL | GRPO & RLVR | 2024 | 3 | ppo, rlhf | GRPO 公式、去掉 critic、可验证奖励、DAPO、争议(RL 真的提升推理吗)
+test-time-compute | 测试时计算缩放 | Test-time Compute | 2024 | 2 | reasoning-models, scaling-laws | 推理预算、思考长度、过度思考、自适应、性价比、测试时训练
+math-code-proof | 数学、代码与形式化证明 | Math, Code & Formal Proof | 2024 | 2 | reasoning-models, logic-reasoning | AlphaProof、Lean、IMO 2025 金牌、AlphaEvolve、代码推理、2026 进展
+@agents
+prompt-engineering | 提示工程 | Prompt Engineering | 2020 | 3 | in-context-learning, instruction-tuning | 清晰指令、示例、角色、结构化、系统提示、评测驱动迭代
+rag | 检索增强生成 | Retrieval-Augmented Generation | 2020 | 3 | sentence-embeddings, prompt-engineering | 切块、向量检索、混合检索、重排、GraphRAG、失败模式、评估
+vector-search | 向量检索与近似最近邻 | Vector Search & ANN | 2016 | 2 | sentence-embeddings, graph-theory | HNSW、IVF、PQ、召回-延迟权衡、向量数据库
+tool-use | 工具调用与 MCP | Tool Use & MCP | 2023 | 3 | instruction-tuning, decoding | Toolformer、函数调用、JSON schema、MCP、A2A、错误处理、Skills
+agent-loop | 智能体循环 | The Agent Loop | 2023 | 3 | tool-use, chain-of-thought | ReAct、Reflexion、规划-执行、停止条件、工作流 vs 智能体
+context-engineering | 上下文工程与记忆 | Context Engineering | 2025 | 3 | agent-loop, long-context, rag | 上下文预算、压缩、子智能体隔离、记忆文件、缓存、渐进披露
+coding-agents | 编程智能体 | Coding Agents | 2024 | 3 | agent-loop, reasoning-models | Copilot→Cursor→Claude Code/Codex、SWE-bench、沙箱、测试闭环、vibe coding、2026 现状
+multi-agent | 多智能体系统 | Multi-agent Systems | 2023 | 2 | agent-loop | 编排者-工人、辩论、角色分工、成本、失败分类、何时不用
+computer-use | 计算机操作智能体 | Computer Use | 2024 | 2 | agent-loop, document-gui-understanding | 截图-动作循环、OSWorld、WebArena、可靠性、浏览器智能体、风险
+agent-evaluation | 智能体评测与可观测 | Agent Evaluation & Observability | 2024 | 2 | agent-loop, llm-evaluation | τ-bench、GAIA、METR 时间跨度、轨迹评估、追踪、线上评估
+@systems
+gpu-accelerators | GPU 与 AI 芯片 | GPUs & AI Accelerators | 2007 | 3 | linear-algebra | CUDA、并行、HBM 带宽、浮点格式、TPU、NVIDIA 世代、国产芯片、内存墙
+distributed-training | 分布式训练 | Distributed Training | 2019 | 3 | gpu-accelerators, backprop | 数据/张量/流水线并行、ZeRO/FSDP、通信、检查点、混合精度、故障
+kv-cache | KV 缓存与推理两阶段 | KV Cache & Inference | 2019 | 3 | transformer, gpu-accelerators | prefill/decode、显存计算、连续批处理、PagedAttention/vLLM、前缀缓存、PD 分离
+quantization | 量化 | Quantization | 2022 | 3 | gpu-accelerators, transformer | INT8/INT4/FP8、对称/非对称、GPTQ/AWQ、GGUF、QAT、BitNet
+speculative-decoding | 投机解码 | Speculative Decoding | 2023 | 2 | kv-cache, decoding | 草稿-验证、接受率、无损性、Medusa/EAGLE、MTP
+flash-attention | FlashAttention 与内核优化 | FlashAttention & Kernels | 2022 | 2 | transformer, gpu-accelerators | IO 感知、分块、内存层级、编译器(torch.compile/XLA)、Triton
+edge-deployment | 端侧部署与小模型 | Edge & Small Models | 2023 | 2 | quantization, distillation | llama.cpp、Apple/手机 NPU、小模型、MLX、隐私、剪枝
+economics-energy | 算力经济与能源 | Compute Economics & Energy | 2023 | 2 | distributed-training, scaling-laws | 训练成本、token 价格下降、数据中心、电力、出口管制、推理经济学
+@safety
+adversarial-robustness | 对抗样本与鲁棒性 | Adversarial Robustness | 2013 | 2 | cnn, optimization | FGSM/PGD、对抗训练、物理攻击、分布偏移、投毒
+explainability | 可解释性方法 | Explainable AI | 2016 | 2 | ensembles, cnn | LIME、SHAP、显著图、Grad-CAM、探针、可解释 vs 可信
+mechanistic-interpretability | 机制可解释性 | Mechanistic Interpretability | 2022 | 3 | transformer, explainability | 电路、归纳头、叠加、SAE、归因图、激活修补、金门大桥 Claude
+hallucination | 幻觉与事实性 | Hallucination | 2022 | 3 | decoding, rag | 成因、2025 年评测激励论文、校准、缓解、引用
+fairness-privacy | 偏见、公平与隐私 | Bias, Fairness & Privacy | 2016 | 2 | evaluation-metrics, word-embeddings | COMPAS、公平性不可能定理、Gender Shades、差分隐私、联邦学习、遗忘
+jailbreak-injection | 越狱与提示注入 | Jailbreaks & Prompt Injection | 2023 | 2 | agent-loop, constitutional-ai | 直接/间接注入、致命三要素、防御分层、红队、供应链(概念与防御)
+alignment-problem | 对齐问题与可扩展监督 | The Alignment Problem | 2016 | 3 | reward-hacking, constitutional-ai | 内/外对齐、欺骗性对齐、弱到强、辩论、思维链监控、涌现失准
+governance | 治理与社会影响 | AI Governance & Society | 2023 | 2 | alignment-problem, economics-energy | 欧盟 AI 法案、中国规定、前沿安全框架、就业、版权、水印、2026 进展
+@frontier
+robot-learning | 机器人学习 | Robot Learning | 2016 | 2 | offline-imitation, cnn | 感知-控制、仿真到现实、域随机化、扩散策略、数据瓶颈、ALOHA
+vla | 视觉-语言-动作模型 | Vision-Language-Action Models | 2023 | 3 | robot-learning, vlm, score-flow-matching | RT-2、OpenVLA、π0、动作 token、快慢系统、人形机器人
+world-models | 世界模型 | World Models | 2018 | 3 | model-based-rl, video-generation, self-supervised-vision | Ha&Schmidhuber、JEPA/V-JEPA 2、Genie 3、Cosmos、空间智能、两条路线
+autonomous-driving | 自动驾驶 | Autonomous Driving | 2004 | 2 | object-detection, offline-imitation | DARPA 挑战赛、分级、模块化→端到端、BEV、Waymo/Tesla、长尾
+protein-folding | 蛋白质折叠与 AlphaFold | AlphaFold | 2020 | 3 | transformer, graph-neural-networks | CASP、Evoformer、AF2/AF3、2024 诺贝尔化学奖、蛋白设计、局限
+ai-for-science | AI for Science | AI for Science | 2023 | 2 | protein-folding, diffusion | GraphCast/GenCast 天气、材料、PINN/神经算子、AI 科学家智能体、争议
+neuro-ai | 神经科学与 AI 的对照 | NeuroAI | 2017 | 2 | hopfield-boltzmann, representation-learning, world-models | 突触可塑性/LTP、脉冲神经网络、反传生物合理性、预测编码、连接组(FlyWire)、能效
+agi-debate | AGI 之辩与开放问题 | AGI & Open Problems | 2025 | 3 | world-models, alignment-problem, reasoning-models, memory-architectures | 定义、ARC-AGI、持续学习、数据效率、时间线分歧、怀疑派、开放问题清单

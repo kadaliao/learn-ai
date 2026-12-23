@@ -1,0 +1,36 @@
+# id | 名称 | 所在知识点 | 要让用户亲手体会到什么
+gradient-descent | 山谷里的小球 | optimization | 在等高线损失地形上放下小球，调学习率/动量/噪声，看它震荡、发散、逃离鞍点；可对比 SGD/Momentum/Adam 轨迹
+bayes-update | 贝叶斯侦探 | probability | 1000 个小人点阵：调患病率、灵敏度、假阳性率，看阳性者里真患病的比例；直观理解基率谬误
+matrix-transform | 掰弯空间 | linear-algebra | 拖动两个基向量，看网格、单位圆和一张小图案被线性变换；显示行列式与特征方向
+entropy-game | 惊奇计 | information-theory | 拖动概率条改变分布，实时看熵、与目标分布的交叉熵和 KL；20 问猜动物的最优提问
+astar-maze | A* 迷宫 | search-astar | 画墙，比较 BFS/Dijkstra/贪心/A* 展开的格子数与路径，逐步动画
+minimax-ttt | 不可战胜的井字棋 | minimax | 与 minimax 对弈，侧边显示它展开的博弈树规模与各落点估值，开关 alpha-beta 对比剪枝数
+eliza-chat | 与 1966 年聊天 | eliza | 真实可用的中文 ELIZA 规则引擎，聊天同时可以翻开"它其实在做什么"看命中的规则
+polynomial-fit | 过拟合剧场 | generalization | 拖动多项式次数和正则强度，看训练/测试误差的 U 形曲线与拟合曲线抽搐
+kmeans | K 均值舞会 | clustering | 点击撒点，逐步执行分配/更新两步，Voronoi 着色，可见初始化不好时的坏结果
+perceptron | 教一个神经元 | perceptron | 点击添加两类点，单步看权重向量旋转与分界线移动；一键 XOR 看它永远不收敛
+mlp-playground | 神经网络游乐场 | mlp | 真实可训练的小 MLP（纯 JS），螺旋/圆环/XOR 数据，调层数神经元激活函数，实时决策边界与损失曲线
+backprop-graph | 逆流而上的梯度 | backprop | 一个小计算图，逐步前向再逐步反向，每个节点显示数值与局部梯度，用户能改输入
+hopfield-memory | 会回忆的网络 | hopfield-boltzmann | 存几个像素字形，用户涂抹/加噪后让网络异步更新恢复，显示能量下降
+gridworld-q | 老鼠学走迷宫 | q-learning | 可编辑网格世界，Q-learning 实时训练，格内四向 Q 值着色，调 ε/α/γ
+bandit-casino | 五台老虎机 | bandits | 用户先亲手拉 40 次，再与 ε-greedy/UCB/Thompson 比遗憾曲线
+convolution-kernel | 卷积显微镜 | convolution | 在小画布上涂画或选内置图案，编辑 3x3 核，动画显示滑窗与输出特征图，内置边缘/模糊/锐化
+diffusion-2d | 从噪声里长出形状 | diffusion | 二维点云（螺旋/心形/文字）前向加噪、用解析得分反向去噪，时间轴可拖动，对比 DDPM 随机与 DDIM 确定
+latent-space | 潜空间漫步 | vae | 二维潜空间地图上移动，实时解码出参数化生成的小脸/字形并可插值，显示先验分布与空洞区域
+word-analogy | 词的星座 | word-embeddings | 手工构造的低维词向量散点，选三个词做类比 a-b+c，看向量平移和最近邻
+attention-heat | 注意力之眼 | attention | 一句话里悬停/点选词看注意力弧线，可改 QK 温度、切换不同的头（指代/相邻/语法），展示 softmax 计算
+transformer-anatomy | 走进一个 Transformer 块 | transformer | 逐步播放一个 token 穿过 嵌入→注意力→残差→FFN→logits 的数据流剖面动画，形状标注，可改层数头数看参数量
+tokenizer-bpe | 把文字切碎 | tokenization | 用户输入一段文字，逐步执行 BPE 合并训练，彩色切片显示 token；对比中英文与 strawberry
+sampling-dice | 温度与骰子 | decoding | 下一个词分布柱状图，调温度/top-k/top-p/min-p 看截断与重归一，连续抽样写出一句话
+scaling-curve | 缩放定律预算师 | scaling-laws | 给定算力预算分配参数量与数据量，Chinchilla 公式算损失，找最优点；对数坐标可切换
+moe-router | 专家调度台 | mixture-of-experts | token 流经路由器被分派给 top-k 专家，观察负载不均与均衡损失开关，显示激活参数占比
+kv-cache-meter | KV 缓存计算器 | kv-cache | 有/无缓存两种方式逐 token 生成的计算格子动画；选层数/头数/上下文长度估算显存
+quantize-lens | 把数字压扁 | quantization | 权重直方图从 FP32 压到 INT8/4/2/三值，显示误差与体积，对称/非对称、逐张量/逐通道切换
+speculative-race | 草稿与校对 | speculative-decoding | 普通解码与投机解码赛跑动画，调接受率与草稿长度看加速比
+rag-retrieval | 图书管理员 | rag | 一个小知识库，用户提问，看切块、向量+关键词打分、重排、拼进提示词的全过程（纯前端 TF-IDF 近似）
+agent-stepper | 智能体的一天 | agent-loop | 模拟智能体完成任务的思考-行动-观察循环，用户可在某步注入工具报错或改预算，看它如何恢复/失控
+reward-model | 你来当标注员 | rlhf | 用户两两比较回答，Bradley-Terry 实时拟合奖励分，再看按奖励过度优化后回答如何变得谄媚
+superposition | 一个神经元，几件事 | mechanistic-interpretability | 5 个特征塞进 2 维的玩具模型，调稀疏度看特征从正交到五边形叠加（可用预计算/实时小优化）
+adversarial-panda | 欺骗分类器 | adversarial-robustness | 一个内置小线性/MLP 数字分类器，调 ε 看 FGSM 扰动如何翻转预测，放大显示扰动
+self-consistency | 多数表决 | search-self-consistency | 单条推理正确率 p、采样数 N、验证器质量三个旋钮，看投票/选优准确率曲线与模拟样本
+double-pendulum-wm | 在梦里练习 | world-models | 学一个简单动力系统的模型，对比真实与想象轨迹随步数的误差累积；调模型误差与重新观测间隔

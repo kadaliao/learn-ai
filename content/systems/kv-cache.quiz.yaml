@@ -1,0 +1,71 @@
+quiz:
+  - type: single
+    level: 1
+    q: '为什么旧 token 的键和值可以缓存起来反复用？'
+    options: ['所有对话里相同的词都有相同的键和值', '旧 token 只依赖左边内容，算完不再变', 'softmax 会把它们归一化成固定的常数', '模型在生成时会暂时冻结整个词表']
+    answer: 1
+    explain: '新 token 出现在右边，因果遮挡让它影响不到左边。双向注意力就没有这个便利，每加一个词，前面的表示都会变。'
+  - type: numeric
+    level: 2
+    q: '某模型 40 层、4 个键值头、每头 128 维，缓存用 1 字节存储。每个 token 占多少 KiB？'
+    answer: 40
+    tolerance: 0
+    unit: 'KiB'
+    explain: '$2\times40\times4\times128\times1=40960$ 字节 $=40$ KiB。'
+  - type: numeric
+    level: 2
+    q: '每个 token 的缓存为 128 KiB，上下文 16384 个 token。单个对话的 KV 缓存是多少 GiB？'
+    answer: 2
+    tolerance: 0
+    unit: 'GiB'
+    explain: '$16384\times128$ KiB $=2097152$ KiB $=2$ GiB。'
+  - type: match
+    level: 1
+    q: '把推理里的概念与描述配对'
+    pairs: [['prefill', '并行处理提示词，主要吃算力'], ['decode', '逐个生成，主要吃内存带宽'], ['连续批处理', '写完的请求立刻让位'], ['PagedAttention', '缓存切成小块，按需分配']]
+    explain: '前两项是推理的两个阶段，后两项分别解决排队和显存浪费。'
+  - type: multi
+    level: 2
+    q: '一个智能体的前缀缓存命中率很低。哪些改动可能提高它？'
+    options: ['把当前时间从系统提示开头移到末尾', '保持工具说明的排列顺序固定', '调低采样温度', '压缩历史时少改动较早的内容']
+    answer: [0, 1, 3]
+    explain: '缓存要求从第一个 token 起完全一致。时间戳、随机排序的工具列表和改写早期历史都会让后面全部失效。温度与此无关。'
+  - type: judge
+    level: 2
+    q: '两个请求只有第一个 token 不同，后面一万个 token 完全相同，这一万个 token 的缓存也不能直接共用。'
+    answer: true
+    explain: '每个 token 的键值都受左边全部内容影响。第一个 token 不同，后面的表示都跟着变，前缀缓存无法命中。'
+  - type: single
+    level: 2
+    q: '线上服务的用户反馈：文字正在流畅输出时，偶尔会突然停顿一秒。最可能的原因是？'
+    options: ['别人的超长提示词占住了 GPU', '模型遇到生词，正在联网查词典', '采样温度过低，抽签花的时间变长', '缓存写满后被转换成了文本文件']
+    answer: 0
+    explain: '长提示的 prefill 会长时间占满计算单元，同卡的 decode 只能等。把提示切段或做 PD 分离都能缓解。'
+  - type: single
+    level: 3
+    q: '一张卡有 60 GB 可放缓存，每个对话占 1.5 GB，此时 GPU 算力利用率只有 20%。要提高吞吐，最有效的方向是？'
+    options: ['换一张算力翻倍、显存相同的卡', '把每个对话的缓存压小一半', '提高每个回答的最大长度上限', '把模型的词表规模扩大一倍']
+    answer: 1
+    explain: '最多只能装 40 个对话，显存先满了，算力还有富余。缓存减半就能装 80 个，更大的批次才能把算力用起来。'
+  - type: order
+    level: 1
+    q: '一次对话请求在推理引擎里经历的过程，按先后排列'
+    items: ['提示词进入队列', '并行处理提示词并写入缓存', '产出第一个 token', '逐个生成，每步追加一条键值', '遇到结束符，释放缓存块']
+    explain: '首字延迟由排队和 prefill 决定，之后的流畅度由 decode 决定。释放的缓存块马上可以给下一个请求。'
+synapses:
+  transformer:
+    why: '缓存的就是自注意力里每层的键和值，因果遮挡保证它们不变'
+    type: single
+    level: 2
+    q: '有了 KV 缓存，生成新 token 时，注意力里哪一部分仍然必须现算？'
+    options: ['所有旧 token 的查询向量', '所有旧 token 的值向量', '新 token 的查询、键和值', '旧 token 之间的注意力分数']
+    answer: 2
+    explain: '新 token 要用自己的查询去比较所有旧键，它的键和值也要算出来追加进缓存。旧 token 的查询以后不会再用到。'
+  gpu-accelerators:
+    why: '显存容量决定能装下多少对话，内存带宽决定吐字快慢'
+    type: single
+    level: 2
+    q: '权重 30 GB、KV 缓存 10 GB，内存带宽 4 TB/s，只服务一个用户。每秒最多约生成多少 token？'
+    options: ['约 40', '约 100', '约 133', '约 400']
+    answer: 1
+    explain: '每步要读权重和缓存共 40 GB，$4000/40=100$。只算权重会得到约 133，忽略了缓存也要读。'

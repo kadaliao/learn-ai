@@ -1,0 +1,6 @@
+.sc-q { font: 400 17px/1.7 var(--display); margin-bottom: 10px; }
+.sc-votes { display: grid; gap: 6px; font-size: 13.5px; } .sc-row { display: grid; grid-template-columns: 5em 1fr 2em; gap: 10px; align-items: center; min-height: 24px; } .sc-row output { text-align: right; font-variant-numeric: tabular-nums; color: var(--haze); }
+.sc-dots { display: flex; flex-wrap: wrap; gap: 4px; } .sc-dots i { width: 14px; height: 14px; border-radius: 50% 50% 50% 20%; background: var(--c); } .sc-dots i.pick { outline: 2.5px solid #ffe25a; outline-offset: 1px; }
+.sc-row.ok { color: #4dffa1; }
+.sc-key { font-size: 13px; color: var(--haze); margin: 8px 0 14px; }
+.sc-say { font: 400 17px/1.65 var(--display); margin: 14px 0; min-height: 3.3em; }

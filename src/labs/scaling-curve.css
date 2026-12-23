@@ -1,0 +1,6 @@
+.scc-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.scc-key { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 8px; font-size: 13px; color: var(--haze); font-variant-numeric: tabular-nums; } .scc-key i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 50% 40% 50% 60%; }
+.scc-say { margin-top: 12px; padding-left: 14px; border-left: 2px solid #ffe25a; font-size: 14.5px; line-height: 1.7; min-height: 5.1em; }
+.scc-src { margin-top: 18px; padding-top: 10px; border-top: 1px solid var(--lab-line); font-size: 12.5px; line-height: 1.65; color: var(--haze); }
+.scc-src button { min-height: 32px; margin-right: 16px; border-bottom: 1.5px solid transparent; } .scc-src button[aria-pressed='true'] { color: var(--glow); border-color: var(--dye); }
+.scc-src code { display: block; margin: 8px 0 4px; font: 12.5px/1.6 var(--mono); color: var(--dye); overflow-wrap: anywhere; }

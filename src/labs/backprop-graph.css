@@ -1,0 +1,9 @@
+.bg-say { font: 400 17px/1.65 var(--display); margin-top: 14px; min-height: 5em; } .bg-say code { font: 14px var(--mono); color: #ff9d45; white-space: normal; }
+.bg-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.lab .bg-svg { width: 100%; touch-action: pan-y; font-variant-numeric: tabular-nums; } .bg-svg text { font: 13px var(--text); text-anchor: middle; fill: var(--glow); }
+.bg-svg .op { font-size: 17px; } .bg-svg .val { fill: #5cc8ff; font-weight: 600; } .bg-svg .grad { fill: #ff9d45; font-weight: 600; } .bg-svg .loc { fill: #ff9d45; font-size: 12px; paint-order: stroke; stroke: var(--field-2); stroke-width: 5px; }
+.bg-pulse { stroke-linecap: round; stroke-dasharray: 14 400; animation: bg-run .7s var(--ease) both; } .bg-pulse.back { animation-direction: reverse; }
+@keyframes bg-run { from { stroke-dashoffset: 14; } to { stroke-dashoffset: -260; } }
+.bg-key { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 13px; color: var(--haze); }
+.bg-tab { margin-top: 14px; border-collapse: collapse; font-size: 13.5px; font-variant-numeric: tabular-nums; } .bg-tab th { font-weight: 400; color: var(--haze); text-align: left; } .bg-tab td, .bg-tab th { padding: 4px 18px 4px 0; border-bottom: 1px solid var(--lab-line); }
+@media (prefers-reduced-motion: reduce) { .bg-pulse { display: none; } }

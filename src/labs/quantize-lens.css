@@ -1,0 +1,5 @@
+.ql-say { font: 400 17px/1.65 var(--display); margin: 14px 0; min-height: 3.3em; }
+.ql-names { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; font-size: 13px; color: var(--haze); margin-bottom: 4px; }
+.ql-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.ql-size { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; font-size: 13.5px; margin-top: 14px; color: var(--haze); } .ql-size b { color: var(--glow); font-weight: 600; font-variant-numeric: tabular-nums; }
+.ql-size div { height: 12px; background: var(--field); border-radius: 2px 8px; } .ql-size div span { display: block; height: 100%; background: var(--dye); border-radius: 2px 8px; transition: width .3s var(--ease); }

@@ -1,0 +1,11 @@
+.tt-say { font: 400 17px/1.6 var(--display); margin-top: 14px; min-height: 3.2em; }
+.tt-top { display: flex; flex-wrap: wrap; gap: 18px 26px; align-items: flex-start; }
+.tt-board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; width: min(100%, 252px); aspect-ratio: 1; background: var(--mist); flex: none; margin: 0 auto; }
+.tt-board button { position: relative; background: var(--field-2); display: grid; place-items: center; min-width: 0; min-height: 0; }
+.tt-board button:not(:disabled):hover { background: var(--field-3); } .tt-board button.hit { background: #ffe25a2e; }
+.tt-board svg { width: 62%; overflow: visible; } .tt-board path, .tt-board circle { fill: none; stroke-width: 9; stroke-linecap: round; }
+.tt-board small { font-size: 13px; color: var(--c); } .tt-board small::before { content: ''; display: block; width: 14px; height: 14px; margin: 0 auto 4px; border-radius: 50%; background: var(--c); opacity: .85; }
+.tt-side { flex: 1 1 230px; min-width: 0; font-size: 13.5px; color: var(--haze); font-variant-numeric: tabular-nums; }
+.tt-bar { display: grid; gap: 3px; margin-bottom: 12px; } .tt-bar b { color: var(--glow); font: 400 25px/1.15 var(--display); } .tt-bar u { display: block; height: 9px; min-width: 2px; border-radius: 2px 7px 2px 7px; background: var(--c); transition: width .4s var(--ease); }
+.lab .tt-tree { touch-action: pan-y; margin-top: 16px; }
+.tt-key { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; font-size: 12.5px; color: var(--haze); } .tt-key i { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }

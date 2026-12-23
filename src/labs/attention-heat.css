@@ -1,0 +1,29 @@
+.ath-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ath-bar small { font-size: 13px; color: var(--haze); }
+.ath-swap { margin-left: auto; font: 400 19px/1.4 var(--display); white-space: nowrap; }
+.ath-swap button { margin: 0 5px; padding: 2px 10px; min-height: 36px; border-radius: 4px 14px 4px 14px; background: var(--field); box-shadow: inset 0 0 0 1.5px #ffe25a; }
+.ath-swap b { font-weight: 400; color: #ffe25a; } .ath-swap s { margin-left: 8px; font-size: 14px; color: var(--mist); text-decoration: none; }
+.ath-swap button:hover s { color: var(--glow); }
+.ath-scope { position: relative; margin-top: 12px; }
+.ath-toks { display: flex; justify-content: space-between; }
+.ath-toks button { min-height: 44px; padding: 0 2px; font: 400 19px/1.3 var(--display); white-space: nowrap; color: var(--glow); transition: color .2s; }
+.ath-toks button[aria-pressed='true'] { text-decoration: underline; text-underline-offset: 7px; text-decoration-thickness: 2px; }
+.ath-toks .ath-bos { font-size: 12px; color: var(--mist); }
+.ath-say { margin: 6px 0 16px; padding-left: 14px; border-left: 2px solid; font-size: 14.5px; line-height: 1.7; min-height: 3.4em; }
+.ath-two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; margin-top: 18px; }
+.ath-heat { min-width: 0; } .ath-heat p, .ath-calc p { font-size: 12.5px; color: var(--haze); } .ath-heat p { margin-top: 6px; }
+.ath-calc { min-width: 0; } .ath-calc em { font-style: normal; }
+.ath-calc table { width: 100%; border-collapse: collapse; margin: 6px 0; font-size: 12.5px; line-height: 1.9; font-variant-numeric: tabular-nums; }
+.ath-calc th { font-weight: 400; color: var(--mist); text-align: right; } .ath-calc td { text-align: right; padding: 0 2px; }
+.ath-calc th:first-child, .ath-calc td:first-child { text-align: left; white-space: nowrap; } .ath-calc th:last-child { text-align: left; padding-left: 12px; }
+.ath-calc td:last-child { display: grid; grid-template-columns: 1fr 3em; gap: 4px; align-items: center; padding-left: 12px; }
+.ath-calc td i { height: 8px; background: var(--field); border-radius: 4px; overflow: hidden; } .ath-calc td b { display: block; height: 100%; border-radius: 4px; transition: width .3s var(--ease); }
+.ath-off { color: var(--mist); }
+.ath-eff { font-size: 13.5px; color: var(--haze); } .ath-eff b { color: var(--glow); font-variant-numeric: tabular-nums; }
+.lab:has(.ath-two) { container-type: inline-size; }
+@container (max-width: 500px) {
+  .ath-two { grid-template-columns: minmax(0, 1fr); }
+  .ath-toks button { font-size: 15px; padding: 0; } .ath-toks .ath-bos { font-size: 11px; }
+  .ath-swap { margin-left: 0; }
+}
+@container (max-width: 270px) { .ath-toks button { font-size: 13px; } }

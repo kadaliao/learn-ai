@@ -1,0 +1,7 @@
+.mt-say { font: 400 17px/1.6 var(--display); margin-top: 14px; min-height: 3.2em; }
+.mt-cv { cursor: grab; border-radius: 4px 18px 4px 18px; background: #0b0820; } .mt-cv:active { cursor: grabbing; }
+.mt-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.mt-num { display: flex; flex-wrap: wrap; gap: 12px 26px; align-items: center; margin-top: 14px; font-size: 13.5px; color: var(--haze); font-variant-numeric: tabular-nums; }
+.mt-num b { color: var(--glow); font-weight: 600; margin-left: 6px; }
+.mt-m { display: grid; grid-template-columns: 66px 66px; gap: 4px; padding: 2px 9px; border: solid var(--haze); border-width: 0 1.5px; border-radius: 9px; }
+.lab .mt-m input { width: 100%; background: none; border: 0; border-bottom: 1px solid var(--lab-line); border-radius: 0; padding: 4px 2px; text-align: center; color: var(--c); font-size: 15px; font-variant-numeric: tabular-nums; }
