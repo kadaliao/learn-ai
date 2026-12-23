@@ -2,6 +2,8 @@
 
 把整个 AI 知识体系种进一颗会生长、会放电的大脑：153 个知识点、269 条依赖，每个知识点都有讲解和题库（共 1497 道题），其中 35 个配了能亲手玩的互动实验。
 
+在线体验：https://kadaliao.github.io/learn-ai/
+
 ## 运行
 
 ```bash
@@ -12,7 +14,7 @@ pnpm install
 pnpm dev
 ```
 
-打开 http://localhost:5199 。构建静态站点用 `pnpm build`，产物在 `dist/`，放到任何静态服务器都能用（不能直接双击 html，因为内容按需加载）。
+打开 http://localhost:5199 。构建静态站点用 `pnpm build`，产物在 `dist/`，放到任何静态服务器都能用（不能直接双击 html，因为内容按需加载）。推送到 `main` 会自动构建并部署到 GitHub Pages。
 
 ## 它怎么工作
 
